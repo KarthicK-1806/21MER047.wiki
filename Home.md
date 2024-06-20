@@ -4,5 +4,8 @@ Welcome to the 21MER047 wiki!
 ![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/9b75e8fe-c160-4f8e-96bd-54adfc790ad2)
 ![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/93ae723c-61f4-4a3d-8546-aed60d8ccdbe)
 ![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/c5990ed9-758a-48c3-95ab-967071a1d29c)
+![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/a3ec1fd0-77ca-4e85-bd17-dd55a9f0f835)
+![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/12648854-ccc9-46cc-a128-2e4b83d72bad)
+![image](https://github.com/KarthicK-1806/21MER047/assets/173236604/3333707f-1220-4c27-85ea-d28b4e7e44eb)
 
 
